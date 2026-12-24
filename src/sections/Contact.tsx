@@ -44,7 +44,7 @@ function HoopCourt() {
 
 export function Footer() {
   return (
-    <footer className="container-court relative flex flex-col gap-4 border-t border-chalk/10 pb-20 pt-6 font-hud text-[11px] font-semibold uppercase tracking-[0.16em] text-chalk/45 sm:flex-row sm:items-center sm:justify-between">
+    <footer className="container-court relative flex flex-col gap-4 border-t border-chalk/10 pb-20 pt-6 sm:pb-28 font-hud text-[11px] font-semibold uppercase tracking-[0.16em] text-chalk/45 sm:flex-row sm:items-center sm:justify-between">
       <span>© {new Date().getFullYear()} {profile.firstName} {profile.lastName}</span>
       <div className="flex gap-4 text-chalk/60">
         <a href={profile.github} target="_blank" rel="noreferrer" aria-label="GitHub" className="transition-colors hover:text-ball">
@@ -126,7 +126,7 @@ export function Contact() {
                   rel="noreferrer"
                   className={cn(
                     buttonVariants({ variant: 'outline' }),
-                    'h-auto flex-col gap-1.5 rounded-2xl px-2 py-3 text-[10px] tracking-[0.12em] sm:h-12 sm:flex-row sm:gap-2 sm:rounded-full sm:px-6 sm:py-0 sm:text-[13px] sm:tracking-[0.14em]',
+                    'h-auto flex-col gap-1.5 rounded-2xl px-2 py-3 text-[10px] tracking-[0.12em] sm:h-12 sm:flex-row sm:gap-2 sm:rounded-full sm:px-6 sm:py-0 lg:px-4 xl:px-6 sm:text-[13px] sm:tracking-[0.14em]',
                   )}
                 >
                   <Icon size={16} /> {label} <ArrowUpRight size={14} className="hidden sm:block" />

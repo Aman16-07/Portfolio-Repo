@@ -219,7 +219,7 @@ export function Projects() {
               <span className="text-chalk-muted">Projects</span>
             </div>
             <h2 className="mt-4 font-display text-[clamp(44px,7vw,100px)] uppercase leading-[0.9] text-chalk [@media(max-height:780px)]:text-[54px]">
-              Highlight reel<span className="text-ball">.</span>
+              Highlight Project<span className="text-ball">.</span>
             </h2>
           </div>
           <div className="hidden shrink-0 text-right sm:block">
