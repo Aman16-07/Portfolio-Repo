@@ -3,14 +3,15 @@ import { cva, type VariantProps } from 'class-variance-authority'
 import { cn } from '@/lib/utils'
 
 const badgeVariants = cva(
-  'inline-flex items-center rounded-full border px-3 py-1 text-xs font-medium transition-colors',
+  'inline-flex items-center gap-1.5 rounded-full border px-3 py-1 font-hud text-[11px] font-semibold uppercase tracking-[0.08em] transition-colors',
   {
     variants: {
       variant: {
-        default: 'border-transparent bg-ink text-white',
-        secondary: 'border-transparent bg-surface-soft text-ink-muted',
-        outline: 'border-line bg-transparent text-ink-muted',
-        accent: 'border-transparent bg-lime text-ink',
+        default: 'border-transparent bg-primary text-primary-foreground',
+        secondary: 'border-transparent bg-secondary text-secondary-foreground',
+        outline: 'border-border bg-transparent text-muted-foreground',
+        accent: 'border-transparent bg-accent text-accent-foreground',
+        court: 'border-primary/40 bg-primary/10 text-ball-soft',
       },
     },
     defaultVariants: { variant: 'secondary' },
@@ -22,3 +23,5 @@ export interface BadgeProps extends React.HTMLAttributes<HTMLSpanElement>, Varia
 export function Badge({ className, variant, ...props }: BadgeProps) {
   return <span className={cn(badgeVariants({ variant }), className)} {...props} />
 }
+
+export { badgeVariants }
